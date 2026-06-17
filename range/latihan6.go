@@ -2,15 +2,11 @@ package main
 import "fmt"
 
 func latihanKeenam() {
-	angka := []int{1, 2, 3}
+	dataAngka := []int{1, 2, 3}
 
-	for i := range angka {
-		angka[i] = angka[i] * 10
+	for i, v := range dataAngka {
+		dataAngka[i] = v * 10
 	}
 
-	fmt.Print("[")
-	for _, v := range angka {
-		fmt.Print(" ", v)
-	}
-	fmt.Print("]")
+	fmt.Print(dataAngka)
 }
