@@ -19,5 +19,5 @@ func main() {
 	// latihanKeempat()
 	// latihanKelima()
 	latihanKeenam()
-	latihamTujuh()
+	// latihamTujuh()
 }
