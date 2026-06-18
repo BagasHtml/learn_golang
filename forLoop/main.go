@@ -9,5 +9,6 @@ func main() {
 	// latihan()
 	// latihanFor()
 	// latihan3()
-	latihan4()
+	// latihan4()
+	latihanKelima()
 }
